@@ -11,6 +11,7 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildFeatures { viewBinding = true }
     compileOptions {
@@ -25,4 +26,5 @@ dependencies {
     implementation("com.google.android.material:material:1.12.0")
     implementation("androidx.recyclerview:recyclerview:1.3.2")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7") // lifecycleScope (서버 호출)
+    androidTestImplementation("androidx.test:runner:1.6.2") // 노선 평가 계측 테스트
 }

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/routeTitle" style="@style/Heading"/>
+    <TextView android:id="@+id/routeInfo" style="@style/Body" android:layout_marginTop="12dp"/>
+    <TextView style="@style/Body" android:text="@string/review_route_scope" android:layout_marginTop="8dp"/>
+    <TextView android:id="@+id/dataNotice" style="@style/Body" android:layout_marginTop="16dp"
+        android:background="@color/green_soft" android:padding="12dp" android:textColor="@color/green_dark"/>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="20dp" android:orientation="vertical">
+            <TextView style="@style/Body" android:text="@string/review_average"/>
+            <TextView android:id="@+id/averageValue" style="@style/Time" android:layout_marginTop="4dp"/>
+            <androidx.appcompat.widget.AppCompatRatingBar android:id="@+id/averageStars"
+                style="?android:attr/ratingBarStyleSmall" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:numStars="5" android:stepSize="0.1" android:isIndicator="true"
+                android:progressTint="@color/green" android:progressBackgroundTint="@color/line"
+                android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/reviewCount" style="@style/Body" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.button.MaterialButton android:id="@+id/writeButton"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:text="@string/review_write"/>
+    <TextView style="@style/Heading" android:text="@string/review_latest" android:textSize="20sp"
+        android:layout_marginTop="24dp" android:layout_marginBottom="16dp"/>
+    <ProgressBar android:id="@+id/progress" android:layout_width="40dp" android:layout_height="40dp"
+        android:layout_gravity="center" android:visibility="gone" android:contentDescription="@string/review_loading"/>
+    <TextView android:id="@+id/statusMessage" style="@style/Body" android:paddingTop="12dp"
+        android:paddingBottom="20dp" android:visibility="gone" android:accessibilityLiveRegion="polite"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/retryButton"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone"
+        android:text="@string/review_retry"/>
+</LinearLayout>

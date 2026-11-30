@@ -15,9 +15,12 @@
                     <com.google.android.material.button.MaterialButton android:id="@+id/favoritesButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/favorite_routes" style="@style/Widget.Material3.Button.OutlinedButton" app:cornerRadius="14dp" android:minHeight="56dp" app:icon="@drawable/ic_star"/>
                     <Space android:layout_width="1dp" android:layout_height="12dp"/>
                     <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/notificationsSwitch" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/notification_settings" android:textColor="@color/ink" android:textSize="16sp" android:minHeight="56dp" android:paddingStart="16dp" android:paddingEnd="8dp"/>
+                    <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/communityNotificationsSwitch" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="커뮤니티 댓글 알림" android:textColor="@color/ink" android:textSize="16sp" android:minHeight="56dp" android:paddingStart="16dp" android:paddingEnd="8dp"/>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
             <Space android:layout_width="1dp" android:layout_height="24dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/reportButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/report_menu" style="@style/Widget.Material3.Button.OutlinedButton" app:cornerRadius="14dp" android:minHeight="56dp" app:icon="@drawable/ic_bell"/>
+            <Space android:layout_width="1dp" android:layout_height="12dp"/>
             <com.google.android.material.button.MaterialButton android:id="@+id/logoutButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/logout" style="@style/Widget.Material3.Button.OutlinedButton" app:cornerRadius="14dp" android:minHeight="56dp"/>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

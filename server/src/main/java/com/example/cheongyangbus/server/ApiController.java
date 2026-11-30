@@ -91,6 +91,7 @@ public class ApiController {
     /** 시간표 한 편을 앱에 보내는 모양 (v_schedule 뷰에서 읽음) */
     private static final String SCHEDULE_COLUMNS = """
             v.schedule_id     AS scheduleId,
+            v.route_id        AS routeId,
             v.origin_region   AS originRegion,
             v.origin_terminal AS originTerminal,
             v.dest_region     AS destRegion,

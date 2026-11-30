@@ -11,7 +11,9 @@ data class BusTime(
     val duration: String = "1시간 20분",
     val status: String = "운행예정",
     val scheduleId: Int = 0, // 서버(MySQL) schedule 테이블의 운행편 번호
-    val active: Boolean = true // false = 관리자가 노선·시간표를 삭제(사용 중지)한 편 (즐겨찾기에서만 보임)
+    val active: Boolean = true, // false = 관리자가 노선·시간표를 삭제(사용 중지)한 편 (즐겨찾기에서만 보임)
+    // 서버 route 테이블의 노선 번호. 노선 평가는 이 번호로 저장·조회합니다.
+    val routeId: String? = null
 ) {
     val route: String get() = "$origin → $destination"
     val key: String get() = "$origin|$destination|$departure|$arrival"
@@ -26,6 +28,7 @@ data class BusTime(
         putExtra("status", status)
         putExtra("scheduleId", scheduleId)
         putExtra("active", active)
+        putExtra("route_id", routeId)
     }
 
     companion object {
@@ -37,7 +40,8 @@ data class BusTime(
             intent.getStringExtra("duration") ?: "1시간 20분",
             intent.getStringExtra("status") ?: "운행예정",
             intent.getIntExtra("scheduleId", 0),
-            intent.getBooleanExtra("active", true)
+            intent.getBooleanExtra("active", true),
+            intent.getStringExtra("route_id")
         )
     }
 }

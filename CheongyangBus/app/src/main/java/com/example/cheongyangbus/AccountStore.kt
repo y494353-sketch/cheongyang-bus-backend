@@ -39,6 +39,10 @@ object AccountStore {
     fun loginId(context: Context): String? =
         prefs(context).getString(LOGIN_ID_KEY, null)
 
+    // 노선 평가 작성자 (로그인한 아이디, 로그아웃 상태면 null)
+    fun currentUserId(context: Context): String? =
+        loginId(context)?.takeIf { it.isNotBlank() }
+
     // 로그인 상태 확인
     fun isLoggedIn(context: Context): Boolean =
         loginId(context) != null

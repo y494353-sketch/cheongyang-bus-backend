@@ -18,6 +18,7 @@ repositories {
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-web'
     implementation 'org.springframework.boot:spring-boot-starter-jdbc'
+    implementation 'org.springframework.boot:spring-boot-starter-mail' // 건의 사항·버그 리포트 메일
     implementation 'org.springframework.security:spring-security-crypto' // BCrypt 만 사용
     runtimeOnly 'com.mysql:mysql-connector-j'
 }

@@ -49,6 +49,17 @@ class MyPageActivity : BaseActivity() {
             AccountStore.setAlarmsOn(this, on)
         }
 
+        binding.communityNotificationsSwitch.isChecked = CommunityAlerts.enabled(this)
+        binding.communityNotificationsSwitch.setOnCheckedChangeListener { _, on ->
+            CommunityAlerts.setEnabled(this, on)
+            if (on) CommunityAlerts.requestPermission(this)
+        }
+
+        // 건의 사항·버그 신고 (관리자 메일로 보냄)
+        binding.reportButton.setOnClickListener {
+            startActivity(Intent(this, ReportActivity::class.java))
+        }
+
         // 로그아웃
         binding.logoutButton.setOnClickListener {
             MaterialAlertDialogBuilder(this)

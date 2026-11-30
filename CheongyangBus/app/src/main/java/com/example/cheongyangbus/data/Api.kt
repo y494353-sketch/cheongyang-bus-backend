@@ -89,6 +89,12 @@ object Api {
         check(request("DELETE", "/api/favorites?loginId=${enc(loginId)}&scheduleId=$scheduleId"))
     }
 
+    /** 건의 사항(type = "SUGGESTION")·버그 리포트("BUG")를 관리자 메일로 보냄. device 는 기기·안드로이드 버전 */
+    suspend fun sendReport(token: String?, type: String, content: String, device: String) {
+        val body = JSONObject().put("type", type).put("content", content).put("device", device)
+        check(request("POST", "/api/reports", body, token))
+    }
+
     // ------------------------------------------------------------------ 내부
 
     private fun account(loginId: String, password: String) =
@@ -156,7 +162,8 @@ internal fun busList(json: String): List<BusTime> {
             duration = o.getString("durationText"),
             status = currentStatus(departure, arrival),
             scheduleId = o.getInt("scheduleId"),
-            active = isActive(o.opt("active"))
+            active = isActive(o.opt("active")),
+            routeId = o.opt("routeId")?.toString()
         )
     }
 }

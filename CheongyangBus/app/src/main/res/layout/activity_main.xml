@@ -12,6 +12,10 @@
                 <com.google.android.material.button.MaterialButton android:id="@+id/favoriteButton" style="@style/Widget.Material3.Button.TextButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/favorite" app:icon="@drawable/ic_star"/>
                 <com.google.android.material.button.MaterialButton android:id="@+id/myPageButton" style="@style/Widget.Material3.Button.TextButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/my_page" app:icon="@drawable/ic_person"/>
             </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/communityButton" style="@style/Widget.Material3.Button.TextButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/community" app:icon="@drawable/ic_community"/>
+            </LinearLayout>
             <Space android:layout_width="1dp" android:layout_height="26dp"/>
             <TextView style="@style/Body" android:text="@string/service_label"/>
             <Space android:layout_width="1dp" android:layout_height="8dp"/>

@@ -103,6 +103,14 @@ class BusDetailActivity : BaseActivity() {
             }
         }
 
+        // 노선 평가 작성·보기 (서버에 저장, 같은 노선의 다른 출발편과 함께 모아 보여 줌)
+        binding.writeReviewButton.setOnClickListener {
+            startActivity(bus.detailIntent(this).setClass(this, ReviewWriteActivity::class.java))
+        }
+        binding.viewReviewsButton.setOnClickListener {
+            startActivity(bus.detailIntent(this).setClass(this, ReviewListActivity::class.java))
+        }
+
         // 출발 알림: 출발 10분 전에 휴대폰 알림 예약/해제
         binding.alarmButton.setOnClickListener {
             if (alarms.isSet(bus)) {

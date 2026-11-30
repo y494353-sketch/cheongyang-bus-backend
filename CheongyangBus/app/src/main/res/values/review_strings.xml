@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="review_write">노선 평가 작성</string>
+    <string name="review_view">노선 평가 보기</string>
+    <string name="review_demo_notice">임시 테스트 데이터 · 이 기기에만 저장됩니다. 예시 후기와 직접 작성한 후기를 함께 표시하며, 다른 기기의 사용자와 공유되지 않습니다.</string>
+    <string name="review_api_notice">서버에 등록된 노선 평가입니다.</string>
+    <string name="review_trip_notice">이용 인증은 아직 연동되지 않았습니다. 실제 이용한 노선의 후기를 남겨 주세요.</string>
+    <string name="review_route_scope">같은 출발지·도착지의 평가를 출발 시각에 관계없이 모아 보여 줍니다.</string>
+    <string name="review_route_info">출발지: %1$s\n도착지: %2$s\n선택한 운행편: %3$s 출발 · %4$s 도착\n예상 소요시간: %5$s</string>
+    <string name="review_rating_label">노선 이용은 어떠셨나요?</string>
+    <string name="review_rating_hint">별을 눌러 1~5점을 선택해 주세요</string>
+    <string name="review_rating_value">%1$d / 5점</string>
+    <string name="review_card_rating">%1$s  %2$d / 5점</string>
+    <string name="review_rating_accessibility">노선 별점, 1점부터 5점까지 선택</string>
+    <string name="review_comment_label">이용 후기</string>
+    <string name="review_comment_hint">이용하며 느낀 점을 남겨 주세요 (최대 1,000자)</string>
+    <string name="review_submit">평가 등록</string>
+    <string name="review_cancel">취소</string>
+    <string name="review_saved_demo">평가가 이 기기에 임시 등록되었습니다.</string>
+    <string name="review_saved_server">평가가 등록되었습니다.</string>
+    <string name="review_rating_error">별점을 1~5점 중에서 선택해 주세요.</string>
+    <string name="review_comment_error">이용 후기를 입력해 주세요.</string>
+    <string name="review_comment_long">후기는 1,000자 이하로 입력해 주세요.</string>
+    <string name="review_login_required">작성자 확인을 위해 다시 로그인해 주세요.</string>
+    <string name="review_average">평균 별점</string>
+    <string name="review_average_value">%1$.1f / 5.0</string>
+    <string name="review_average_empty">아직 별점이 없어요</string>
+    <string name="review_count">전체 평가 %1$d개</string>
+    <string name="review_latest">노선 이용 후기 · 최신순</string>
+    <string name="review_empty">아직 등록된 평가가 없어요.\n첫 번째 이용 후기를 남겨 주세요.</string>
+    <string name="review_retry">다시 불러오기</string>
+    <string name="review_loading">평가를 불러오는 중입니다</string>
+    <string name="review_submitting">평가를 등록하는 중입니다</string>
+    <string name="review_discard_title">평가 작성을 취소할까요?</string>
+    <string name="review_discard_message">작성 중인 별점과 후기는 저장되지 않습니다.</string>
+    <string name="review_keep_writing">계속 작성</string>
+    <string name="review_discard">작성 취소</string>
+    <string name="review_invalid_route">노선 정보가 없습니다. 버스 상세정보에서 다시 열어 주세요.</string>
+</resources>

@@ -37,6 +37,8 @@ class MainActivity : BaseActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
         prepareScreen(binding.root)
+        CommunityAlerts.schedule(this)
+        CommunityAlerts.askOnce(this)
 
         // 즐겨찾기
         binding.favoriteButton.setOnClickListener {
@@ -57,6 +59,10 @@ class MainActivity : BaseActivity() {
             startActivity(
                 Intent(this, MyPageActivity::class.java)
             )
+        }
+
+        binding.communityButton.setOnClickListener {
+            startActivity(Intent(this, CommunityActivity::class.java))
         }
 
         // 청양 도착 버스 검색

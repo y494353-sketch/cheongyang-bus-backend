@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 내 정보 › 건의 사항·버그 신고 (관리자 메일로 보냄) -->
+    <string name="report_menu">건의 사항·버그 신고</string>
+    <string name="report_title">건의 사항·버그 신고</string>
+    <string name="report_intro">보내 주신 내용은 관리자 메일로 전달됩니다. 버그 리포트에는 어떤 화면에서 무엇을 했을 때 문제가 생겼는지 적어 주세요.</string>
+    <string name="report_type_suggestion">건의 사항</string>
+    <string name="report_type_bug">버그 리포트</string>
+    <string name="report_content_label">내용</string>
+    <string name="report_content_error">내용을 입력해 주세요.</string>
+    <string name="report_send">관리자에게 보내기</string>
+    <string name="report_sent">관리자에게 보냈습니다. 감사합니다.</string>
+    <string name="report_network_error">서버에 연결하지 못했습니다. 네트워크를 확인한 뒤 다시 시도해 주세요.</string>
+</resources>

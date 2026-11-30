@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" app:title="@string/review_write"
+        app:navigationIcon="@drawable/ic_back" app:navigationContentDescription="@string/back"
+        app:titleTextColor="@color/ink"/>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="24dp">
+            <TextView android:id="@+id/routeTitle" style="@style/Heading"/>
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp">
+                <TextView android:id="@+id/routeInfo" style="@style/Body" android:padding="20dp"/>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:id="@+id/dataNotice" style="@style/Body" android:layout_marginTop="16dp"
+                android:background="@color/green_soft" android:padding="12dp" android:textColor="@color/green_dark"/>
+            <TextView style="@style/Body" android:text="@string/review_trip_notice" android:layout_marginTop="12dp"/>
+            <TextView style="@style/Heading" android:text="@string/review_rating_label"
+                android:textSize="20sp" android:layout_marginTop="24dp"/>
+            <androidx.appcompat.widget.AppCompatRatingBar android:id="@+id/ratingBar"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="12dp"
+                android:numStars="5" android:stepSize="1" android:rating="0"
+                android:progressTint="@color/green" android:progressBackgroundTint="@color/line"
+                android:contentDescription="@string/review_rating_accessibility"/>
+            <TextView android:id="@+id/ratingValue" style="@style/Body"
+                android:gravity="center" android:text="@string/review_rating_hint" android:accessibilityLiveRegion="polite"/>
+            <TextView android:id="@+id/ratingError" style="@style/Body"
+                android:text="@string/review_rating_error" android:textColor="?attr/colorError"
+                android:visibility="gone" android:accessibilityLiveRegion="polite"/>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/commentLayout"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" android:hint="@string/review_comment_label"
+                app:counterEnabled="true" app:counterMaxLength="1000" app:helperText="@string/review_comment_hint">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/commentInput"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="top|start" android:minLines="4" android:maxLength="1000"
+                    android:inputType="textMultiLine|textCapSentences" android:importantForAutofill="no"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView android:id="@+id/submitError" style="@style/Body" android:layout_marginTop="12dp"
+                android:textColor="?attr/colorError" android:visibility="gone" android:accessibilityLiveRegion="polite"/>
+            <ProgressBar android:id="@+id/progress" android:layout_width="40dp" android:layout_height="40dp"
+                android:layout_gravity="center" android:layout_marginTop="16dp" android:visibility="gone"
+                android:contentDescription="@string/review_submitting"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/submitButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="20dp" android:text="@string/review_submit"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/cancelButton"
+                style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="56dp" app:cornerRadius="14dp"
+                android:layout_marginTop="12dp" android:text="@string/review_cancel"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -30,6 +30,9 @@
             <com.google.android.material.button.MaterialButton android:id="@+id/favoriteButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/add_favorite" app:icon="@drawable/ic_star"/>
             <Space android:layout_width="1dp" android:layout_height="12dp"/>
             <com.google.android.material.button.MaterialButton android:id="@+id/alarmButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/set_alarm" style="@style/Widget.Material3.Button.OutlinedButton" app:cornerRadius="14dp" android:minHeight="56dp" app:icon="@drawable/ic_bell"/>
+            <Space android:layout_width="1dp" android:layout_height="12dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/writeReviewButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/review_write" app:icon="@drawable/ic_star"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/viewReviewsButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="56dp" app:cornerRadius="14dp" android:text="@string/review_view"/>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </LinearLayout>
