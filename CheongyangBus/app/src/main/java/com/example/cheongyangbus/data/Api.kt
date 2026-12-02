@@ -28,8 +28,8 @@ data class Notice(val id: Int, val title: String, val content: String, val creat
  */
 object Api {
 
-    // 서버 주소. 학교/팀 서버 주소로 바꿔 주세요. (에뮬레이터에서 내 PC 서버는 http://10.0.2.2:8080)
-    const val BASE_URL = "http://10.0.2.2:8080"
+    // 서버 주소. 학교/팀 서버 주소로 바꿔 주세요. (시연용 tailscail로 연결된 pc 서버는 http://100.117.196.36)
+    const val BASE_URL = "http://100.117.196.36"
 
     /** 회원가입. true = 가입됨, false = 이미 있는 아이디 */
     suspend fun signup(loginId: String, password: String): Boolean {
